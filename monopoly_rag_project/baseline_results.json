@@ -1,0 +1,940 @@
+[
+  {
+    "question": "Как определяется порядок первого хода?",
+    "answerable": true,
+    "gold_pages": [
+      "3"
+    ],
+    "retrieved": [
+      {
+        "page": 4,
+        "chunk_id": "p4_c0",
+        "score": 2.78029
+      },
+      {
+        "page": 1,
+        "chunk_id": "p1_c0",
+        "score": 2.46972
+      },
+      {
+        "page": 6,
+        "chunk_id": "p6_c1",
+        "score": 1.98958
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c0",
+        "score": 1.93625
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c0",
+        "score": 1.23694
+      }
+    ]
+  },
+  {
+    "question": "Что происходит, когда игрок останавливается на свободной собственности?",
+    "answerable": true,
+    "gold_pages": [
+      "4"
+    ],
+    "retrieved": [
+      {
+        "page": 6,
+        "chunk_id": "p6_c0",
+        "score": 0.52475
+      },
+      {
+        "page": 4,
+        "chunk_id": "p4_c0",
+        "score": 0.5033
+      },
+      {
+        "page": 8,
+        "chunk_id": "p8_c0",
+        "score": 0.49272
+      },
+      {
+        "page": 2,
+        "chunk_id": "p2_c0",
+        "score": 0.485
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c0",
+        "score": 0.4373
+      }
+    ]
+  },
+  {
+    "question": "Что происходит, если игрок не покупает свободную собственность?",
+    "answerable": true,
+    "gold_pages": [
+      "4"
+    ],
+    "retrieved": []
+  },
+  {
+    "question": "Как определяется арендная плата за объект без построек?",
+    "answerable": true,
+    "gold_pages": [
+      "4"
+    ],
+    "retrieved": []
+  },
+  {
+    "question": "Как меняется арендная плата при наличии домов?",
+    "answerable": true,
+    "gold_pages": [
+      "4",
+      "6"
+    ],
+    "retrieved": []
+  },
+  {
+    "question": "Какие условия должны быть выполнены для строительства дома?",
+    "answerable": true,
+    "gold_pages": [
+      "6"
+    ],
+    "retrieved": [
+      {
+        "page": 6,
+        "chunk_id": "p6_c1",
+        "score": 5.17938
+      },
+      {
+        "page": 6,
+        "chunk_id": "p6_c0",
+        "score": 3.72022
+      },
+      {
+        "page": 1,
+        "chunk_id": "p1_c0",
+        "score": 1.3776
+      }
+    ]
+  },
+  {
+    "question": "В каком порядке разрешается строить дома в цветовом наборе?",
+    "answerable": true,
+    "gold_pages": [
+      "6"
+    ],
+    "retrieved": [
+      {
+        "page": 6,
+        "chunk_id": "p6_c0",
+        "score": 4.4572
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c0",
+        "score": 4.42527
+      },
+      {
+        "page": 4,
+        "chunk_id": "p4_c1",
+        "score": 4.0796
+      },
+      {
+        "page": 4,
+        "chunk_id": "p4_c0",
+        "score": 3.47964
+      },
+      {
+        "page": 6,
+        "chunk_id": "p6_c1",
+        "score": 1.39789
+      }
+    ]
+  },
+  {
+    "question": "Когда игрок может построить отель?",
+    "answerable": true,
+    "gold_pages": [
+      "6"
+    ],
+    "retrieved": []
+  },
+  {
+    "question": "Какие ограничения действуют на количество домов и отелей?",
+    "answerable": true,
+    "gold_pages": [
+      "6"
+    ],
+    "retrieved": [
+      {
+        "page": 6,
+        "chunk_id": "p6_c1",
+        "score": 2.61162
+      },
+      {
+        "page": 6,
+        "chunk_id": "p6_c0",
+        "score": 2.2294
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c0",
+        "score": 1.24318
+      }
+    ]
+  },
+  {
+    "question": "Как поступить при нехватке домов в Банке?",
+    "answerable": true,
+    "gold_pages": [
+      "6"
+    ],
+    "retrieved": [
+      {
+        "page": 6,
+        "chunk_id": "p6_c1",
+        "score": 2.16439
+      },
+      {
+        "page": 6,
+        "chunk_id": "p6_c0",
+        "score": 2.03974
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c0",
+        "score": 1.83134
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c0",
+        "score": 1.71972
+      },
+      {
+        "page": 8,
+        "chunk_id": "p8_c0",
+        "score": 1.44284
+      }
+    ]
+  },
+  {
+    "question": "Как работает залог незастроенной собственности?",
+    "answerable": true,
+    "gold_pages": [
+      "7"
+    ],
+    "retrieved": [
+      {
+        "page": 7,
+        "chunk_id": "p7_c1",
+        "score": 4.94142
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c0",
+        "score": 4.86276
+      },
+      {
+        "page": 8,
+        "chunk_id": "p8_c0",
+        "score": 3.12849
+      },
+      {
+        "page": 4,
+        "chunk_id": "p4_c0",
+        "score": 1.84489
+      },
+      {
+        "page": 4,
+        "chunk_id": "p4_c1",
+        "score": 1.53967
+      }
+    ]
+  },
+  {
+    "question": "Как игрок может выкупить заложенное имущество?",
+    "answerable": true,
+    "gold_pages": [
+      "7"
+    ],
+    "retrieved": [
+      {
+        "page": 7,
+        "chunk_id": "p7_c1",
+        "score": 5.95372
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c0",
+        "score": 4.70315
+      },
+      {
+        "page": 8,
+        "chunk_id": "p8_c0",
+        "score": 3.14816
+      }
+    ]
+  },
+  {
+    "question": "Что происходит при попадании на поле подоходного налога?",
+    "answerable": true,
+    "gold_pages": [
+      "5"
+    ],
+    "retrieved": [
+      {
+        "page": 5,
+        "chunk_id": "p5_c0",
+        "score": 7.64613
+      }
+    ]
+  },
+  {
+    "question": "Какие варианты оплаты подоходного налога описаны?",
+    "answerable": true,
+    "gold_pages": [
+      "5"
+    ],
+    "retrieved": [
+      {
+        "page": 5,
+        "chunk_id": "p5_c0",
+        "score": 7.64613
+      }
+    ]
+  },
+  {
+    "question": "Что происходит при попадании на поле «Шанс»?",
+    "answerable": true,
+    "gold_pages": [
+      "4",
+      "5"
+    ],
+    "retrieved": [
+      {
+        "page": 2,
+        "chunk_id": "p2_c1",
+        "score": 1.38417
+      },
+      {
+        "page": 4,
+        "chunk_id": "p4_c1",
+        "score": 1.20849
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c1",
+        "score": 1.12182
+      },
+      {
+        "page": 1,
+        "chunk_id": "p1_c0",
+        "score": 0.81649
+      },
+      {
+        "page": 4,
+        "chunk_id": "p4_c0",
+        "score": 0.74181
+      }
+    ]
+  },
+  {
+    "question": "Что происходит при попадании на поле «Общественная казна»?",
+    "answerable": true,
+    "gold_pages": [
+      "4",
+      "5"
+    ],
+    "retrieved": []
+  },
+  {
+    "question": "Как поступить с картой «Бесплатно освободиться из тюрьмы» после использования?",
+    "answerable": true,
+    "gold_pages": [
+      "5"
+    ],
+    "retrieved": [
+      {
+        "page": 5,
+        "chunk_id": "p5_c1",
+        "score": 4.40675
+      },
+      {
+        "page": 5,
+        "chunk_id": "p5_c0",
+        "score": 4.22407
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c1",
+        "score": 2.37405
+      },
+      {
+        "page": 2,
+        "chunk_id": "p2_c0",
+        "score": 1.83674
+      },
+      {
+        "page": 8,
+        "chunk_id": "p8_c1",
+        "score": 1.37567
+      }
+    ]
+  },
+  {
+    "question": "Что происходит при пересечении поля GO?",
+    "answerable": true,
+    "gold_pages": [
+      "4"
+    ],
+    "retrieved": [
+      {
+        "page": 4,
+        "chunk_id": "p4_c0",
+        "score": 1.60037
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c1",
+        "score": 1.12182
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c0",
+        "score": 1.10614
+      },
+      {
+        "page": 5,
+        "chunk_id": "p5_c0",
+        "score": 1.09371
+      },
+      {
+        "page": 1,
+        "chunk_id": "p1_c0",
+        "score": 0.81649
+      }
+    ]
+  },
+  {
+    "question": "При каких обстоятельствах игрок попадает в тюрьму?",
+    "answerable": true,
+    "gold_pages": [
+      "5"
+    ],
+    "retrieved": [
+      {
+        "page": 5,
+        "chunk_id": "p5_c0",
+        "score": 2.65925
+      },
+      {
+        "page": 5,
+        "chunk_id": "p5_c1",
+        "score": 2.57827
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c1",
+        "score": 2.37405
+      },
+      {
+        "page": 2,
+        "chunk_id": "p2_c0",
+        "score": 1.83674
+      }
+    ]
+  },
+  {
+    "question": "Какими способами игрок может выйти из тюрьмы?",
+    "answerable": true,
+    "gold_pages": [
+      "5"
+    ],
+    "retrieved": [
+      {
+        "page": 5,
+        "chunk_id": "p5_c0",
+        "score": 2.65925
+      },
+      {
+        "page": 5,
+        "chunk_id": "p5_c1",
+        "score": 2.57827
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c1",
+        "score": 2.37405
+      },
+      {
+        "page": 2,
+        "chunk_id": "p2_c0",
+        "score": 1.83674
+      }
+    ]
+  },
+  {
+    "question": "Можно ли получать арендную плату, находясь в тюрьме?",
+    "answerable": true,
+    "gold_pages": [
+      "5"
+    ],
+    "retrieved": [
+      {
+        "page": 5,
+        "chunk_id": "p5_c0",
+        "score": 2.65925
+      },
+      {
+        "page": 5,
+        "chunk_id": "p5_c1",
+        "score": 2.57827
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c1",
+        "score": 2.37405
+      },
+      {
+        "page": 2,
+        "chunk_id": "p2_c0",
+        "score": 1.83674
+      }
+    ]
+  },
+  {
+    "question": "Что происходит при повторном броске одинаковых значений кубиков?",
+    "answerable": true,
+    "gold_pages": [
+      "3"
+    ],
+    "retrieved": [
+      {
+        "page": 2,
+        "chunk_id": "p2_c0",
+        "score": 1.20582
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c1",
+        "score": 1.0516
+      },
+      {
+        "page": 1,
+        "chunk_id": "p1_c0",
+        "score": 0.99702
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c0",
+        "score": 0.93536
+      },
+      {
+        "page": 4,
+        "chunk_id": "p4_c1",
+        "score": 0.84859
+      }
+    ]
+  },
+  {
+    "question": "Что происходит при третьем подряд дубле?",
+    "answerable": true,
+    "gold_pages": [
+      "3"
+    ],
+    "retrieved": []
+  },
+  {
+    "question": "Какая собственность может продаваться между игроками?",
+    "answerable": true,
+    "gold_pages": [
+      "7"
+    ],
+    "retrieved": [
+      {
+        "page": 8,
+        "chunk_id": "p8_c0",
+        "score": 0.20098
+      },
+      {
+        "page": 2,
+        "chunk_id": "p2_c1",
+        "score": 0.18737
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c0",
+        "score": 0.17438
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c0",
+        "score": 0.174
+      },
+      {
+        "page": 4,
+        "chunk_id": "p4_c0",
+        "score": 0.16309
+      }
+    ]
+  },
+  {
+    "question": "Какие условия указаны для продажи собственности из цветовой группы с постройками?",
+    "answerable": true,
+    "gold_pages": [
+      "7"
+    ],
+    "retrieved": [
+      {
+        "page": 6,
+        "chunk_id": "p6_c1",
+        "score": 1.97208
+      },
+      {
+        "page": 5,
+        "chunk_id": "p5_c1",
+        "score": 1.86386
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c1",
+        "score": 1.62731
+      },
+      {
+        "page": 6,
+        "chunk_id": "p6_c0",
+        "score": 1.61983
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c0",
+        "score": 1.54765
+      }
+    ]
+  },
+  {
+    "question": "Когда игрок признаётся банкротом?",
+    "answerable": true,
+    "gold_pages": [
+      "8"
+    ],
+    "retrieved": [
+      {
+        "page": 8,
+        "chunk_id": "p8_c0",
+        "score": 2.94394
+      }
+    ]
+  },
+  {
+    "question": "Кому передаётся имущество обанкротившегося игрока, если долг перед другим игроком?",
+    "answerable": true,
+    "gold_pages": [
+      "8"
+    ],
+    "retrieved": [
+      {
+        "page": 8,
+        "chunk_id": "p8_c0",
+        "score": 4.26795
+      },
+      {
+        "page": 2,
+        "chunk_id": "p2_c0",
+        "score": 1.45948
+      }
+    ]
+  },
+  {
+    "question": "Как определяется победитель партии?",
+    "answerable": true,
+    "gold_pages": [
+      "8"
+    ],
+    "retrieved": []
+  },
+  {
+    "question": "Какое правило инструкция устанавливает для жетона телепортации?",
+    "answerable": false,
+    "gold_pages": [],
+    "retrieved": []
+  },
+  {
+    "question": "Разрешает ли инструкция отменить уже выполненный ход?",
+    "answerable": false,
+    "gold_pages": [],
+    "retrieved": [
+      {
+        "page": 3,
+        "chunk_id": "p3_c0",
+        "score": 3.62356
+      },
+      {
+        "page": 1,
+        "chunk_id": "p1_c0",
+        "score": 3.49789
+      },
+      {
+        "page": 5,
+        "chunk_id": "p5_c0",
+        "score": 2.3289
+      },
+      {
+        "page": 5,
+        "chunk_id": "p5_c1",
+        "score": 1.2974
+      },
+      {
+        "page": 8,
+        "chunk_id": "p8_c0",
+        "score": 1.25854
+      }
+    ]
+  },
+  {
+    "question": "Содержит ли этот документ полный текст всех карточек «Шанс»?",
+    "answerable": false,
+    "gold_pages": [],
+    "retrieved": [
+      {
+        "page": 2,
+        "chunk_id": "p2_c1",
+        "score": 1.38417
+      },
+      {
+        "page": 4,
+        "chunk_id": "p4_c1",
+        "score": 1.20849
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c1",
+        "score": 1.12182
+      },
+      {
+        "page": 1,
+        "chunk_id": "p1_c0",
+        "score": 0.81649
+      },
+      {
+        "page": 4,
+        "chunk_id": "p4_c0",
+        "score": 0.74181
+      }
+    ]
+  },
+  {
+    "question": "Какой порядок передачи собственности указан при продаже заложенного участка?",
+    "answerable": true,
+    "gold_pages": [
+      "7"
+    ],
+    "retrieved": [
+      {
+        "page": 4,
+        "chunk_id": "p4_c0",
+        "score": 4.83154
+      },
+      {
+        "page": 1,
+        "chunk_id": "p1_c0",
+        "score": 4.75382
+      },
+      {
+        "page": 6,
+        "chunk_id": "p6_c1",
+        "score": 4.38585
+      },
+      {
+        "page": 8,
+        "chunk_id": "p8_c0",
+        "score": 4.13904
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c0",
+        "score": 3.9212
+      }
+    ]
+  },
+  {
+    "question": "Можно ли одновременно совершать строительство и частный обмен?",
+    "answerable": false,
+    "gold_pages": [],
+    "retrieved": []
+  },
+  {
+    "question": "Как поступить, если возник спор о правиле, не описанном в инструкции?",
+    "answerable": false,
+    "gold_pages": [],
+    "retrieved": []
+  },
+  {
+    "question": "Какова сумма штрафа за выход из тюрьмы после третьего неудачного броска?",
+    "answerable": true,
+    "gold_pages": [
+      "5"
+    ],
+    "retrieved": [
+      {
+        "page": 5,
+        "chunk_id": "p5_c1",
+        "score": 5.75684
+      },
+      {
+        "page": 5,
+        "chunk_id": "p5_c0",
+        "score": 4.1476
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c1",
+        "score": 2.37405
+      },
+      {
+        "page": 2,
+        "chunk_id": "p2_c0",
+        "score": 1.83674
+      }
+    ]
+  },
+  {
+    "question": "В каких случаях арендная плата не взимается?",
+    "answerable": true,
+    "gold_pages": [
+      "4",
+      "7"
+    ],
+    "retrieved": []
+  },
+  {
+    "question": "Что происходит, если игрок должен Банку больше, чем может выплатить?",
+    "answerable": true,
+    "gold_pages": [
+      "8"
+    ],
+    "retrieved": [
+      {
+        "page": 3,
+        "chunk_id": "p3_c0",
+        "score": 1.07958
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c1",
+        "score": 1.06848
+      },
+      {
+        "page": 6,
+        "chunk_id": "p6_c1",
+        "score": 1.06176
+      },
+      {
+        "page": 8,
+        "chunk_id": "p8_c0",
+        "score": 1.01135
+      },
+      {
+        "page": 7,
+        "chunk_id": "p7_c0",
+        "score": 0.9706
+      }
+    ]
+  },
+  {
+    "question": "Какие действия разрешены игроку, пока он находится в тюрьме?",
+    "answerable": true,
+    "gold_pages": [
+      "5"
+    ],
+    "retrieved": [
+      {
+        "page": 5,
+        "chunk_id": "p5_c0",
+        "score": 2.65925
+      },
+      {
+        "page": 5,
+        "chunk_id": "p5_c1",
+        "score": 2.57827
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c1",
+        "score": 2.37405
+      },
+      {
+        "page": 2,
+        "chunk_id": "p2_c0",
+        "score": 1.83674
+      }
+    ]
+  },
+  {
+    "question": "Как проводится аукцион непроданной собственности?",
+    "answerable": true,
+    "gold_pages": [
+      "4"
+    ],
+    "retrieved": [
+      {
+        "page": 6,
+        "chunk_id": "p6_c1",
+        "score": 2.08478
+      },
+      {
+        "page": 4,
+        "chunk_id": "p4_c0",
+        "score": 1.54794
+      },
+      {
+        "page": 8,
+        "chunk_id": "p8_c0",
+        "score": 1.54269
+      },
+      {
+        "page": 2,
+        "chunk_id": "p2_c0",
+        "score": 1.48235
+      },
+      {
+        "page": 6,
+        "chunk_id": "p6_c0",
+        "score": 0.52475
+      }
+    ]
+  },
+  {
+    "question": "Сколько дополнительных денег получает каждый участник при использовании Speed Die?",
+    "answerable": true,
+    "gold_pages": [
+      "1"
+    ],
+    "retrieved": [
+      {
+        "page": 1,
+        "chunk_id": "p1_c0",
+        "score": 16.15091
+      },
+      {
+        "page": 2,
+        "chunk_id": "p2_c0",
+        "score": 11.28846
+      },
+      {
+        "page": 3,
+        "chunk_id": "p3_c0",
+        "score": 1.88751
+      },
+      {
+        "page": 8,
+        "chunk_id": "p8_c0",
+        "score": 1.59527
+      },
+      {
+        "page": 6,
+        "chunk_id": "p6_c0",
+        "score": 0.8576
+      }
+    ]
+  }
+]
